@@ -1,5 +1,5 @@
 
-public abstract class Staff implements iStaff {
+public abstract class Staff implements IStaff {
 
     protected int staffNumber;
     protected String staffLocation;
